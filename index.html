@@ -51,6 +51,14 @@
       border-radius: 8px; font-size: 16px; box-shadow: 0 0 24px rgba(0,132,219,.45);
     }
     .btn:hover { background-color: #0073BF; }
+    .btn-alt {
+      display: inline-block; margin-top: .9rem; padding: 12px 24px;
+      border: 1px solid #4A608C; border-radius: 8px; color: #F8FAFF;
+      text-decoration: none; font-weight: 600; font-size: 15px; background: rgba(11,15,26,.45);
+    }
+    .btn-alt:hover { border-color: #8C9EBE; }
+    .note { margin-top: .6rem; font-size: 13px; color: #8C9EBE; }
+    .note a { color: #C3D0E6; }
     .done .word, .done .details { opacity: 1; transform: none; transition: opacity .5s, transform .5s; }
   </style>
 </head>
@@ -73,6 +81,12 @@
       <a id="download-btn" href="https://github.com/devs-bg/Comet-Android-Update/releases/latest" class="btn">
         Download &amp; Update App
       </a>
+      <br>
+      <!-- Obtainium installs Comet from the GitHub releases and keeps it up to date (GrapheneOS and any Android) -->
+      <a href="obtainium://add/https://github.com/devs-bg/Comet-Android-Update" class="btn-alt">
+        Automatic updates with Obtainium
+      </a>
+      <p class="note">No Obtainium yet? <a href="https://github.com/ImranR98/Obtainium/releases/latest">Get it here</a>, then tap the button again.</p>
     </div>
   </div>
 
